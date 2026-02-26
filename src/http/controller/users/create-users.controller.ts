@@ -1,6 +1,6 @@
 import { FastifyRequest, FastifyReply } from "fastify";
 import { z } from "zod";
-import { makeRegisterUseCase } from "@/use-cases/factory/make-register-use-case";
+import { makeRegisterUseCase } from "@/use-cases/factory/users/make-register-use-case";
 
 export async function createUser(request: FastifyRequest, reply: FastifyReply) {
   const bodySchema = z.object({

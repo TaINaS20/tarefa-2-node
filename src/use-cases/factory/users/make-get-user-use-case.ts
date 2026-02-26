@@ -1,5 +1,5 @@
 import { PrismaUsersRepository } from "@/repositories/prisma/users-prisma-repository";
-import { GetUserUseCase } from "../users/get-users";
+import { GetUserUseCase } from "../../users/get-users";
 
 export function makeGetUserUseCase() {
   const usersRepository = new PrismaUsersRepository();

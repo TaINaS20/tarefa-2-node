@@ -1,9 +1,9 @@
 import { PrismaPostsRepository } from "@/repositories/prisma/posts-prisma-repository";
-import { GetPostUseCase } from "../posts/get-posts";
+import { DeletePostUseCase } from "../../posts/delete-post";
 
-export function makeGetPostUseCase() {
+export function makeDeletePostUseCase() {
   const postsRepository = new PrismaPostsRepository();
-  const useCase = new GetPostUseCase(postsRepository);
+  const useCase = new DeletePostUseCase(postsRepository);
 
   return useCase;
 }

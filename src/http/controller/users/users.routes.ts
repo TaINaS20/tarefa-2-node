@@ -1,4 +1,5 @@
 import { FastifyInstance } from "fastify";
+import { verifyJWT } from "@/http/middlewares/verify-jwt";
 
 import { createUser } from "./create-users.controller";
 import { getUsers } from "./get-users.controller";
@@ -12,6 +13,6 @@ export async function usersRoutes(app: FastifyInstance) {
   app.post("/login", authenticate);
   app.get("/", getUsers);
   app.get("/:publicId", getUser);
-  app.put("/:publicId", updateUser);
-  app.delete("/:publicId", deleteUser);
+  app.put("/:publicId", { preHandler: [verifyJWT] }, updateUser);
+  app.delete("/:publicId", { preHandler: [verifyJWT] }, deleteUser);
 }

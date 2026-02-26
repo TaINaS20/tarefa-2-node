@@ -1,5 +1,5 @@
 import { FastifyRequest, FastifyReply } from "fastify";
-import { makeDeleteUserUseCase } from "@/use-cases/factory/make-delete-user-use-case";
+import { makeDeleteUserUseCase } from "@/use-cases/factory/users/make-delete-user-use-case";
 import { ResourceNotFoundError } from "@/use-cases/errors/resource-not-found-error";
 
 export async function deleteUser(request: FastifyRequest, reply: FastifyReply) {

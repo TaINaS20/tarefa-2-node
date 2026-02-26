@@ -1,5 +1,5 @@
 import { FastifyRequest, FastifyReply } from "fastify";
-import { makeDeletePostUseCase } from "@/use-cases/factory/make-delete-post-use-case";
+import { makeDeletePostUseCase } from "@/use-cases/factory/posts/make-delete-post-use-case";
 import { ResourceNotFoundError } from "@/use-cases/errors/resource-not-found-error";
 
 export async function deletePost(request: FastifyRequest, reply: FastifyReply) {

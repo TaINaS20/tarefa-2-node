@@ -1,5 +1,5 @@
 import { FastifyRequest, FastifyReply } from "fastify";
-import { makeGetPostUseCase } from "@/use-cases/factory/make-get-post-use-case";
+import { makeGetPostUseCase } from "@/use-cases/factory/posts/make-get-post-use-case";
 
 export async function getPost(request: FastifyRequest, reply: FastifyReply) {
   const { publicId } = request.params as { publicId: string };

@@ -5,7 +5,7 @@ import { ResourceNotFoundError } from "../errors/resource-not-found-error";
 interface CreatePostRequest {
   titulo: string;
   conteudo: string;
-  userPublicId: string;
+  userId: string;
 }
 
 export class CreatePostUseCase {
@@ -14,9 +14,8 @@ export class CreatePostUseCase {
     private usersRepository: UsersRepository,
   ) {}
 
-  async execute({ titulo, conteudo, userPublicId }: CreatePostRequest) {
-    // Buscar usuário pelo publicId
-    const user = await this.usersRepository.findByPublicId(userPublicId);
+  async execute({ titulo, conteudo, userId }: CreatePostRequest) {
+    const user = await this.usersRepository.findByPublicId(userId);
 
     if (!user) {
       throw new ResourceNotFoundError();

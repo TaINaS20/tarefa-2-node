@@ -1,6 +1,6 @@
 import { FastifyRequest, FastifyReply } from "fastify";
 import { z } from "zod";
-import { makeAuthenticateUseCase } from "@/use-cases/factory/make-authenticate-use-case";
+import { makeAuthenticateUseCase } from "@/use-cases/factory/users/make-authenticate-use-case";
 import { InvalidCredentialsError } from "@/use-cases/errors/invalid-credentials-error";
 
 export async function authenticate(

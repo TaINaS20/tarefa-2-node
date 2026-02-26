@@ -1,9 +1,9 @@
 import { PrismaUsersRepository } from "@/repositories/prisma/users-prisma-repository";
-import { UpdateUserUseCase } from "../users/update-user";
+import { DeleteUserUseCase } from "../../users/delete-user";
 
-export function makeUpdateUserUseCase() {
+export function makeDeleteUserUseCase() {
   const usersRepository = new PrismaUsersRepository();
-  const useCase = new UpdateUserUseCase(usersRepository);
+  const useCase = new DeleteUserUseCase(usersRepository);
 
   return useCase;
 }

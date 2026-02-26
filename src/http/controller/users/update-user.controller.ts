@@ -1,5 +1,5 @@
 import { FastifyRequest, FastifyReply } from "fastify";
-import { makeUpdateUserUseCase } from "@/use-cases/factory/make-update-user-use-case";
+import { makeUpdateUserUseCase } from "@/use-cases/factory/users/make-update-user-use-case";
 import { ResourceNotFoundError } from "@/use-cases/errors/resource-not-found-error";
 import { z } from "zod";
 

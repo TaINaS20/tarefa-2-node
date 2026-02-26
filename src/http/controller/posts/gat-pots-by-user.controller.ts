@@ -1,5 +1,5 @@
 import { FastifyRequest, FastifyReply } from "fastify";
-import { makeGetPostsByUserUseCase } from "@/use-cases/factory/make-get-posts-by-user-use-case";
+import { makeGetPostsByUserUseCase } from "@/use-cases/factory/posts/make-get-posts-by-user-use-case";
 
 export async function getPostsByUser(
   request: FastifyRequest,
